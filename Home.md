@@ -1,1 +1,1 @@
-Welcome to the CP222_Chess wiki!
+Viewing our CP222 Chess final:
